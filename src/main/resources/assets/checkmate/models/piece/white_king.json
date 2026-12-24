@@ -1,0 +1,7 @@
+{
+	"parent": "checkmate:piece/king",
+	"textures": {
+		"0": "checkmate:block/texture_king_white_check",
+		"particle": "checkmate:block/texture_king_white"
+	}
+}

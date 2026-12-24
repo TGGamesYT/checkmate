@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "cells=1,dark=false,full=false": {
+      "model": "checkmate:block/chess_square_1_light"
+    },
+    "cells=1,dark=false,full=true": {
+      "model": "checkmate:block/chess_square_1_light_full"
+    },
+    "cells=1,dark=true,full=false": {
+      "model": "checkmate:block/chess_square_1_dark"
+    },
+    "cells=1,dark=true,full=true": {
+      "model": "checkmate:block/chess_square_1_dark_full"
+    },
+    "cells=2,dark=false,full=false": {
+      "model": "checkmate:block/chess_square_2_light"
+    },
+    "cells=2,dark=false,full=true": {
+      "model": "checkmate:block/chess_square_2_light_full"
+    },
+    "cells=2,dark=true,full=false": {
+      "model": "checkmate:block/chess_square_2_dark"
+    },
+    "cells=2,dark=true,full=true": {
+      "model": "checkmate:block/chess_square_2_dark_full"
+    },
+    "cells=4,dark=false,full=false": {
+      "model": "checkmate:block/chess_square_4_light"
+    },
+    "cells=4,dark=false,full=true": {
+      "model": "checkmate:block/chess_square_4_light_full"
+    },
+    "cells=4,dark=true,full=false": {
+      "model": "checkmate:block/chess_square_4_dark"
+    },
+    "cells=4,dark=true,full=true": {
+      "model": "checkmate:block/chess_square_4_dark_full"
+    },
+    "cells=8,dark=false,full=false": {
+      "model": "checkmate:block/chess_square_8_light"
+    },
+    "cells=8,dark=false,full=true": {
+      "model": "checkmate:block/chess_square_8_light_full"
+    },
+    "cells=8,dark=true,full=false": {
+      "model": "checkmate:block/chess_square_8_dark"
+    },
+    "cells=8,dark=true,full=true": {
+      "model": "checkmate:block/chess_square_8_dark_full"
+    }
+  }
+}

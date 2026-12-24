@@ -1,0 +1,7 @@
+{
+	"parent": "checkmate:piece/pawn",
+	"textures": {
+		"0": "checkmate:block/texture_pawn_black",
+		"particle": "checkmate:block/texture_pawn_black"
+	}
+}

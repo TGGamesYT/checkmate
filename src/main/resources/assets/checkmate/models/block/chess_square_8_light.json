@@ -1,0 +1,6 @@
+{
+  "parent": "checkmate:block/chess_square_base",
+  "textures": {
+    "square": "checkmate:block/chess_square_8_light"
+  }
+}

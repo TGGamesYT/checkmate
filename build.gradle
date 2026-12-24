@@ -1,0 +1,74 @@
+import java.time.LocalDate
+import java.time.ZoneOffset
+
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+// MCVER-YY.M.D, from the build date (UTC), e.g. 26.4-26.12.5
+def buildDate = LocalDate.now(ZoneOffset.UTC)
+version = "${project.minecraft_version}-${buildDate.year % 100}.${buildDate.monthValue}.${buildDate.dayOfMonth}"
+group = project.group
+
+base {
+	archivesName = "checkmate"
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"checkmate" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "checkmate-test"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// pure-Java MP3 decoder: chess.com's sounds are downloaded at runtime, Minecraft only decodes Vorbis
+	implementation "javazoom:jlayer:1.0.1"
+	include "javazoom:jlayer:1.0.1"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE.txt") {
+		rename { "${it}_$projectName" }
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "checkmate:piece/bishop",
+	"textures": {
+		"0": "checkmate:block/texture_bishop_black",
+		"particle": "checkmate:block/texture_bishop_black"
+	}
+}

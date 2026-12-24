@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "W": "minecraft:white_wool",
+    "G": "minecraft:lime_wool"
+  },
+  "pattern": [
+    "WG",
+    "GW"
+  ],
+  "result": {
+    "count": 4,
+    "id": "checkmate:chess_square"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "checkmate:block/chess_screen"
+  }
+}

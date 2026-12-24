@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "minecraft:black_concrete",
+    "P": "minecraft:glass_pane",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " C ",
+    "CPC",
+    " R "
+  ],
+  "result": {
+    "count": 2,
+    "id": "checkmate:chess_screen"
+  }
+}

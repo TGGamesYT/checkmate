@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "facing=north,full=false": {
+      "model": "checkmate:block/chess_screen"
+    },
+    "facing=north,full=true": {
+      "model": "checkmate:block/chess_screen_full"
+    },
+    "facing=east,full=false": {
+      "model": "checkmate:block/chess_screen",
+      "y": 90
+    },
+    "facing=east,full=true": {
+      "model": "checkmate:block/chess_screen_full"
+    },
+    "facing=south,full=false": {
+      "model": "checkmate:block/chess_screen",
+      "y": 180
+    },
+    "facing=south,full=true": {
+      "model": "checkmate:block/chess_screen_full"
+    },
+    "facing=west,full=false": {
+      "model": "checkmate:block/chess_screen",
+      "y": 270
+    },
+    "facing=west,full=true": {
+      "model": "checkmate:block/chess_screen_full"
+    }
+  }
+}

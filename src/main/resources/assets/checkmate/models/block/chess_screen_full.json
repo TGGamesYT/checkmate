@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "checkmate:block/chess_screen_front",
+    "particle": "checkmate:block/chess_screen_frame"
+  }
+}

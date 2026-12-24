@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "dev.tggamesyt.checkmate.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractClientPlayerMixin",
+		"AvatarRendererMixin",
+		"AvatarRenderStateMixin",
+		"LivingEntityRendererMixin",
+		"MinecraftInputMixin",
+		"SoundBufferLibraryMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

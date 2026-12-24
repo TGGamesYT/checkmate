@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "checkmate",
+	"version": "${version}",
+	"name": "Checkmate",
+	"description": "Chess boards built from carpet-thin squares, looking and sounding like chess.com.",
+	"authors": [
+		"TGdoesCode"
+	],
+	"contact": {
+		"homepage": "https://tggamesyt.dev",
+		"sources": "https://github.com/tggamesyt/checkmate-private"
+	},
+	"license": "MIT",
+	"icon": "assets/checkmate/logo.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.tggamesyt.checkmate.Checkmate"
+		],
+		"client": [
+			"dev.tggamesyt.checkmate.client.CheckmateClient"
+		]
+	},
+	"mixins": [
+		"checkmate.mixins.json",
+		{
+			"config": "checkmate.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
